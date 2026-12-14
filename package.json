@@ -1,0 +1,1 @@
+{"bin":{"context-compress":"src/cli.mjs"},"description":"Dependency-free extractive context compression for LLM inputs (TF-IDF + query boost + MMR).","main":"src/context-compress.mjs","name":"context-compress","private":true,"scripts":{"demo":"node src/cli.mjs --budget 220 --query \"リリース日と担当と予算は？\" examples/meeting.txt","test":"node --test"},"type":"module","version":"0.1.0"}

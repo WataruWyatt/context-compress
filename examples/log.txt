@@ -1,0 +1,11 @@
+2026-12-14 09:00:01 INFO server started port=8080
+2026-12-14 09:01:12 INFO health check ok
+2026-12-14 09:02:03 INFO health check ok
+2026-12-14 09:03:44 WARN response time 820ms path=/api/search
+2026-12-14 09:04:10 INFO health check ok
+2026-12-14 09:05:31 ERROR database connection pool exhausted max=20 active=20
+2026-12-14 09:05:32 ERROR request failed status=503 path=/api/orders
+2026-12-14 09:06:02 WARN retrying database connection attempt=2
+2026-12-14 09:06:20 INFO database connection recovered
+2026-12-14 09:07:15 INFO health check ok
+2026-12-14 09:08:40 INFO deploy version 1.4.2 completed
